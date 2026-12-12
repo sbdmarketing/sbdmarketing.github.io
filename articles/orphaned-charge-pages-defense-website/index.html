@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finding Orphaned Charge Pages on a Criminal Defense Website</title><meta name="description" content="Orphaned charge pages exist on a defense firm site but nothing links to them. Here is how to find them, decide what to keep and link them back into the site."><link rel="canonical" href="https://sbdmarketing.github.io/articles/orphaned-charge-pages-defense-website/">
+<meta property="og:type" content="website"><meta property="og:title" content="Finding Orphaned Charge Pages on a Criminal Defense Website"><meta property="og:description" content="Orphaned charge pages exist on a defense firm site but nothing links to them. Here is how to find them, decide what to keep and link them back into the site."><meta property="og:url" content="https://sbdmarketing.github.io/articles/orphaned-charge-pages-defense-website/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Finding Orphaned Charge Pages on a Criminal Defense Website", "description": "Orphaned charge pages exist on a defense firm site but nothing links to them. Here is how to find them, decide what to keep and link them back into the site.", "datePublished": "2026-12-12", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/orphaned-charge-pages-defense-website/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Finding Orphaned Charge Pages on a Criminal Defense Website</h1>
+<div class="byline">SBD Marketing · December 12, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#how-defense-sites-end-up-with-orphans">How defense sites end up with orphans</a></li><li><a href="#finding-them-with-a-crawl-and-a-list">Finding them with a crawl and a list</a></li><li><a href="#deciding-what-each-orphan-should-become">Deciding what each orphan should become</a></li><li><a href="#linking-rescued-pages-back-into-the-site">Linking rescued pages back into the site</a></li><li><a href="#keeping-orphans-from-coming-back">Keeping orphans from coming back</a></li><li><a href="#questions-defense-lawyers-ask-about-orphaned-pages">Questions defense lawyers ask about orphaned pages</a></li></ol></nav>
+<p>An orphaned page is a page on your website that no other page links to. It exists, it may even be listed in your sitemap, but a visitor clicking through your menus and articles can never reach it. On criminal defense sites this happens more often than most lawyers expect. A firm adds a page about a new charge, a contractor builds it, the menu never gets updated, and the page sits alone for years.</p>
+<p>Google can still find an orphaned page through a sitemap or an outside link. What it loses is context. Internal links tell Google which pages you consider important and how they relate to each other, and a charge page with no internal links pointing at it sends a weak signal about both. Fixing orphans is one of the cheaper technical SEO jobs on a defense site, and it often helps pages that have been stuck on page two for no obvious reason.</p>
+<h2 id="how-defense-sites-end-up-with-orphans">How defense sites end up with orphans</h2>
+<p>Most orphans come from ordinary site maintenance. A few patterns show up again and again:</p>
+<ul><li>A redesign drops old practice area pages from the new menu, but the pages themselves stay live.</li><li>A blog post links to a charge page, then the post gets deleted during a cleanup.</li><li>Landing pages built for an ad campaign stay published after the campaign ends.</li><li>Someone creates a city version of a charge page and forgets to link it from the main charge page.</li><li>A page gets renamed, the old URL redirects correctly, but no current page links to the new URL.</li></ul>
+<p>None of these are mistakes anyone would notice by looking at the homepage. You only find them by comparing what exists against what is linked.</p>
+<h2 id="finding-them-with-a-crawl-and-a-list">Finding them with a crawl and a list</h2>
+<p>The basic method is a comparison between two lists. The first list is every URL you know exists. The second is every URL a crawler can reach by following links from the homepage.</p>
+<ol><li>Export every URL from your XML sitemap. If your CMS has a page list or export, pull that too, since sitemaps sometimes miss things.</li><li>In Search Console, open the Performance report and export the pages that received impressions over the last 16 months. This catches live pages that neither list included.</li><li>Run a desktop SEO crawler starting from your homepage, with sitemap crawling turned off so it only follows links.</li><li>Put both lists in a spreadsheet and flag every URL that appears in the first list but not in the crawl.</li></ol>
+<p>Several crawlers can do the comparison for you if you give them the sitemap as a separate source, and they will label the leftovers as orphan URLs. The spreadsheet method works fine for a site with a few hundred pages.</p>
+<h2 id="deciding-what-each-orphan-should-become">Deciding what each orphan should become</h2>
+<p>Not every orphan deserves to be rescued. Go through the flagged list one page at a time and put each into one of three groups.</p>
+<p>The first group is pages that still matter. A page on a charge you actively defend belongs in your structure. Link to it from the relevant practice area hub, from related charge pages and from any process pages where it fits naturally.</p>
+<p>The second group is pages that overlap with something better. An old "felony theft" page next to a newer and stronger "theft charges" page should usually be merged. Move anything useful into the stronger page, then redirect the old URL to it with a single 301.</p>
+<p>The third group is pages with no purpose left. Expired campaign landing pages and test pages fall here. Redirect them if they have outside links or traffic, and remove them otherwise.</p>
+<h2 id="linking-rescued-pages-back-into-the-site">Linking rescued pages back into the site</h2>
+<p>Where you add links matters as much as adding them. A charge page linked only from a footer list of 80 practice areas gets little benefit. Links from pages that cover closely related topics carry more meaning for readers and for Google.</p>
+<p>For a rescued page about, say, possession with intent to distribute, sensible linking spots include the main drug charges page, the simple possession page, any page about search and seizure issues and the pages for courts where those cases are usually heard. Use descriptive anchor text that names the charge rather than "learn more."</p>
+<p>Breadcrumbs help keep this from happening again. When every charge page has a defined parent in the site structure, a new page automatically gets at least one link back up the tree. This guide to <a href="https://sbd-marketing.webflow.io/articles/breadcrumbs-charge-court-process-pages">planning breadcrumbs for charge, court and process pages</a> walks through how to set that up.</p>
+<h2 id="keeping-orphans-from-coming-back">Keeping orphans from coming back</h2>
+<p>A quarterly check is enough for most defense firms. Run the same crawl and comparison, then look only at what has changed since last time. It takes far less time once the first cleanup is done.</p>
+<p>It also helps to add one step to your publishing routine. Before a new page goes live, write down at least two existing pages that will link to it, and add those links the same day. Lawyers who write their own content can do this in a few minutes. If an agency or contractor publishes for you, ask them to include the linking pages in their report.</p>
+<p>You can find more guides on crawling, site structure and speed in this collection of <a href="https://officialsbdmarketing.code.blog/">technical SEO guides for law firm websites</a>.</p>
+<h2 id="questions-defense-lawyers-ask-about-orphaned-pages">Questions defense lawyers ask about orphaned pages</h2>
+<h3>Will Google index a page that has no internal links?</h3>
+<p>It can, especially if the page is in your sitemap. But an indexed orphan tends to rank poorly because Google has little evidence of how it fits into your site or how much you value it.</p>
+<h3>Is a link in the footer enough to fix an orphan?</h3>
+<p>It technically removes the orphan status, but it adds little context. A link from a closely related page in the body of the content does far more for both readers and rankings.</p>
+<h3>How many orphaned pages is too many?</h3>
+<p>There is no set number. Any orphan that covers a charge you want cases for is worth fixing, even if it is the only one on the site.</p>
+<p>SBD Marketing works only with criminal defense law firms, one firm per city. It helps them with SEO audits that turn up problems like orphaned pages, web design for defense firms, rankings in Google search and the map pack for the charges they defend, and visibility in AI assistants such as ChatGPT, Gemini, Claude and Perplexity.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../new-charge-page-first-90-days-search-data/">Tracking a New Charge Page Through Its First 90 Days in Search</a></li><li><a href="../keyword-research-basics-defense-lawyer-new-to-seo/">Keyword Research Basics for a Defense Lawyer New to SEO</a></li><li><a href="../diagnosing-charge-page-slowly-lost-rankings/">Diagnosing a Charge Page That Slowly Lost Its Google Rankings</a></li><li><a href="../url-inspection-tool-defense-charge-pages/">Checking How Google Sees a Charge Page With URL Inspection</a></li></ul></div></div></article><footer><div class="wrap">© 2026 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
