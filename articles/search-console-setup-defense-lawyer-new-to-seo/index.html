@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setting Up Google Search Console as a Defense Lawyer New to SEO</title><meta name="description" content="A plain walkthrough for defense lawyers new to SEO: adding a site to Google Search Console, choosing a property type, verifying it and what to check first."><link rel="canonical" href="https://sbdmarketing.github.io/articles/search-console-setup-defense-lawyer-new-to-seo/">
+<meta property="og:type" content="website"><meta property="og:title" content="Setting Up Google Search Console as a Defense Lawyer New to SEO"><meta property="og:description" content="A plain walkthrough for defense lawyers new to SEO: adding a site to Google Search Console, choosing a property type, verifying it and what to check first."><meta property="og:url" content="https://sbdmarketing.github.io/articles/search-console-setup-defense-lawyer-new-to-seo/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Setting Up Google Search Console as a Defense Lawyer New to SEO", "description": "A plain walkthrough for defense lawyers new to SEO: adding a site to Google Search Console, choosing a property type, verifying it and what to check first.", "datePublished": "2026-12-23", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/search-console-setup-defense-lawyer-new-to-seo/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Setting Up Google Search Console as a Defense Lawyer New to SEO</h1>
+<div class="byline">SBD Marketing · December 23, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#why-the-account-should-be-in-the-firm-s-name">Why the account should be in the firm's name</a></li><li><a href="#choosing-between-a-domain-property-and-a-url-prefix">Choosing between a domain property and a URL prefix</a></li><li><a href="#verifying-that-you-own-the-site">Verifying that you own the site</a></li><li><a href="#what-to-do-in-the-first-week">What to do in the first week</a></li><li><a href="#reading-your-first-reports-without-overthinking-them">Reading your first reports without overthinking them</a></li><li><a href="#questions-about-search-console-for-new-users">Questions about Search Console for new users</a></li></ol></nav>
+<p>If you have never touched your firm's SEO, Google Search Console is the first tool worth setting up yourself. It is free, it comes straight from Google, and it shows which searches put your pages in front of people. Most lawyers who are new to marketing hear about it from a vendor and assume it belongs to the vendor. It should belong to you.</p>
+<p>Setup takes less than an hour for most firm websites. The hard part is knowing which choices matter and which you can ignore for now. This guide walks through those choices in the order you will meet them, with the defense practice in mind.</p>
+<h2 id="why-the-account-should-be-in-the-firm-s-name">Why the account should be in the firm's name</h2>
+<p>Search Console is tied to a Google account. Create it under an address the firm controls, such as a shared admin mailbox, and avoid a personal Gmail or a marketing company's account. Lawyers change agencies, staff leave and personal accounts get locked. When any of that happens, the firm should still hold the keys to its own search data.</p>
+<p>Once you own the property, you can add your web developer or SEO company as a user. Search Console offers different permission levels, so an outside vendor can see reports without being able to remove you. If a vendor already set up Search Console years ago, ask them to add the firm's account as an owner before you do anything else.</p>
+<h2 id="choosing-between-a-domain-property-and-a-url-prefix">Choosing between a domain property and a URL prefix</h2>
+<p>Search Console asks you to pick a property type on the first screen. The two choices look technical, but the difference is simple.</p>
+<ul><li>A domain property covers every version of your site at once: with and without "www," on http and https, and any subdomains. It needs a DNS record to verify, which means someone logs in where your domain is registered.</li><li>A URL prefix property covers only the exact address you type, such as https://www.yourfirm.com/. It offers more ways to verify, including a small file or a tag added to the site.</li></ul>
+<p>For most defense firms, the domain property is the better long-term choice because nothing slips through the cracks. If nobody at the firm can reach the domain registrar today, start with a URL prefix property so you can see data this week, then add the domain property later.</p>
+<h2 id="verifying-that-you-own-the-site">Verifying that you own the site</h2>
+<p>Google needs proof that you control the site before it shows you anything. For a domain property, Search Console gives you a short line of text to add as a TXT record at your registrar or DNS host. Your web person can do this in a few minutes, and you can paste the instructions straight into an email to them.</p>
+<p>For a URL prefix property, the common routes are uploading an HTML file Google provides, adding a meta tag to the homepage, or connecting an existing Google Analytics or Tag Manager account. Any of them works. Leave the verification file or tag in place afterward, because removing it can cause you to lose access later.</p>
+<p>Verification sometimes fails the first time because DNS changes take a while to spread. Wait an hour and try again before assuming something is broken.</p>
+<h2 id="what-to-do-in-the-first-week">What to do in the first week</h2>
+<p>Data does not appear instantly. Search Console usually needs a couple of days after verification before the Performance report fills in. Use that time for two small jobs.</p>
+<ol><li>Submit your sitemap. Most website platforms create one automatically, often at /sitemap.xml. Enter that address in the Sitemaps section so Google has a clean list of your pages.</li><li>Inspect one important page. Paste the address of your main DUI or assault page into the URL Inspection bar at the top. It tells you whether Google has indexed the page and when it last crawled it.</li></ol>
+<p>If you want a step-by-step list to keep beside you while you do this, the <a href="https://hackmd.io/@E3AX0ZSGSh28GcKhO-YgEQ/search-console-setup-defense-firm-checklist">Search Console setup checklist for criminal defense firms</a> covers the same ground in checklist form.</p>
+<h2 id="reading-your-first-reports-without-overthinking-them">Reading your first reports without overthinking them</h2>
+<p>When the Performance report fills in, start with the Queries tab. You will see the searches that showed your pages, how many times they appeared and how many clicks they got. Look for the charges you handle and the places you practice. A DUI lawyer in Sacramento wants to see "sacramento dui lawyer" and its variations climbing over time.</p>
+<p>Then open the Pages tab. It shows which pages earn impressions. New lawyers are often surprised to find that an old blog post brings in more search traffic than the charge page they paid for. That is useful to know, and it shapes what you fix first.</p>
+<p>Do not judge anything on a few days of data. Set the date range to three months once you have that much, and compare month to month. Search numbers bounce around with court calendars, holidays and Google's own updates.</p>
+<h2 id="questions-about-search-console-for-new-users">Questions about Search Console for new users</h2>
+<h3>Will setting up Search Console change my rankings?</h3>
+<p>No. It is a reporting tool. Verifying your site and submitting a sitemap helps Google find pages, but Search Console does not move rankings by itself.</p>
+<h3>Can my marketing company keep running Search Console for me?</h3>
+<p>They can work in it, and that is normal. The firm should still be an owner on the property so the data stays with you if you change vendors.</p>
+<h3>What if Search Console shows almost no data?</h3>
+<p>A new site or a small one may show very little at first. Check that the site is verified correctly, that the sitemap was accepted and that your main pages are indexed. Then give it a few weeks. For more beginner guides on SEO for lawyers, the <a href="https://officialsbdmarketing.school.blog/">library of SEO basics for attorneys new to marketing</a> is a good next stop.</p>
+<p>SBD Marketing works only with criminal defense firms, one firm per city. It helps those firms with website design, SEO for the charges they defend, visibility in AI search tools such as ChatGPT and Gemini, and SEO audits.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../ranking-warrant-searches-criminal-defense-website/">Ranking for Warrant Searches on a Criminal Defense Website</a></li><li><a href="../fixing-mixed-content-https-errors-defense-firm-website/">Fixing Mixed Content and HTTPS Errors on a Defense Firm Website</a></li><li><a href="../google-january-2027-core-update-defense-sites/">Google Preannounces a January 2027 Core Update: Defense Firm Notes</a></li><li><a href="../mobile-desktop-search-data-defense-charge-pages/">Comparing Mobile and Desktop Search Data for Defense Charge Pages</a></li></ul></div></div></article><footer><div class="wrap">© 2026 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
