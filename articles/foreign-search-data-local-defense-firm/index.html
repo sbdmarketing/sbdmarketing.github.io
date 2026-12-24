@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Filtering Out Foreign Search Data for a Local Defense Firm</title><meta name="description" content="How a local criminal defense firm can filter Search Console data by country so charge page numbers reflect people who could actually hire the firm."><link rel="canonical" href="https://sbdmarketing.github.io/articles/foreign-search-data-local-defense-firm/">
+<meta property="og:type" content="website"><meta property="og:title" content="Filtering Out Foreign Search Data for a Local Defense Firm"><meta property="og:description" content="How a local criminal defense firm can filter Search Console data by country so charge page numbers reflect people who could actually hire the firm."><meta property="og:url" content="https://sbdmarketing.github.io/articles/foreign-search-data-local-defense-firm/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Filtering Out Foreign Search Data for a Local Defense Firm", "description": "How a local criminal defense firm can filter Search Console data by country so charge page numbers reflect people who could actually hire the firm.", "datePublished": "2026-12-24", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/foreign-search-data-local-defense-firm/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Filtering Out Foreign Search Data for a Local Defense Firm</h1>
+<div class="byline">SBD Marketing · December 24, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#why-foreign-impressions-creep-into-a-local-firm-s-data">Why foreign impressions creep into a local firm's data</a></li><li><a href="#filtering-the-performance-report-by-country">Filtering the Performance report by country</a></li><li><a href="#looking-below-the-country-level">Looking below the country level</a></li><li><a href="#reading-trends-once-the-noise-is-gone">Reading trends once the noise is gone</a></li><li><a href="#when-foreign-traffic-is-worth-keeping">When foreign traffic is worth keeping</a></li><li><a href="#questions-defense-lawyers-ask-about-foreign-search-data">Questions defense lawyers ask about foreign search data</a></li></ol></nav>
+<p>A defense firm in one county has no use for searchers in another country. Yet open the Performance report in Google Search Console for almost any local firm and you will find impressions from places the lawyers will never practice. Some come from expats checking on a relative back home. Some come from students, researchers or curious readers who landed on a well written charge page. Others come from automated tools that check rankings from many locations at once.</p>
+<p>None of this is harmful by itself. The trouble starts when those numbers sit inside the totals you use to judge whether a charge page is working. A page can look like it gained visibility when the growth came from a country where you cannot take a single case. This article walks through how to separate local demand from the rest so the numbers you act on describe people who could actually hire you.</p>
+<h2 id="why-foreign-impressions-creep-into-a-local-firm-s-data">Why foreign impressions creep into a local firm's data</h2>
+<p>Google shows your pages to anyone whose search matches, wherever they are. A page explaining what happens at an arraignment answers a question that people ask in many English speaking countries, and the wording of the law is often similar enough that Google treats your page as relevant. Informational pages pick up the most of this traffic. Charge pages with a city name in the title tend to attract less, because the location narrows the match.</p>
+<p>Rank checking software adds another layer. When a vendor checks where you rank, that check can register as an impression even though no person saw it. You cannot remove those views from Search Console, but you can keep them from distorting the decisions you make about which pages to fix.</p>
+<h2 id="filtering-the-performance-report-by-country">Filtering the Performance report by country</h2>
+<p>Search Console lets you add a country filter to the Performance report, and Google now allows more than one country to be selected in that filter. For most American defense firms the right starting point is a single filter for the United States. Apply it, then look again at clicks, impressions and average position for your main charge pages.</p>
+<p>The difference can be large on blog posts and small on charge pages. That gap is useful information in its own right. If a post about field sobriety tests earns most of its impressions abroad, it may be helping your brand in a loose sense, but it is not doing the job of bringing in local callers. A charge page that keeps nearly all of its impressions after the filter is aimed at the right audience.</p>
+<p>Save the filtered view as your default way of reading the report. Some firms create a short written routine so that anyone on staff who checks the data starts from the same view. Comparing a filtered month with an unfiltered one will give you misleading trends.</p>
+<h2 id="looking-below-the-country-level">Looking below the country level</h2>
+<p>A country filter is a blunt tool for a firm that serves three counties. Search Console does not report data by city or county, so you need other ways to narrow things down.</p>
+<ul><li>Compare queries that include your city or county name against queries that do not. The local versions are a cleaner signal of nearby demand.</li><li>Check the Pages tab for charge pages that name a specific courthouse. Impressions on those pages come mostly from people with business in that court.</li><li>Use your analytics tool's city report to see where visitors to a given charge page were located when they arrived.</li><li>Match calls and form submissions to the page they came from, since that tells you what Search Console cannot.</li></ul>
+<p>Your analytics platform will also show country and city data for sessions, and it can be filtered in a similar way. Expect the two tools to disagree on the totals. They count different things, and analytics depends on consent banners and scripts loading correctly.</p>
+<h2 id="reading-trends-once-the-noise-is-gone">Reading trends once the noise is gone</h2>
+<p>With foreign data filtered out, seasonal patterns become easier to see. DUI searches around holidays, spikes after a local news story and slow periods in late summer all stand out more clearly when they are not mixed with unrelated traffic. If you want a method for comparing one year with the next, this guide to <a href="https://telegra.ph/Reading-Year-Over-Year-Traffic-at-a-Criminal-Defense-Firm-12-10">reading year over year traffic at a criminal defense firm</a> covers the comparisons that matter.</p>
+<p>Keep a note of the date you switched to filtered reporting. Anyone looking at an old report later should know why the totals dropped, so they do not mistake a change in method for a loss of rankings.</p>
+<h2 id="when-foreign-traffic-is-worth-keeping">When foreign traffic is worth keeping</h2>
+<p>There are cases where traffic from abroad points to real clients. Firms near military bases, international airports or border crossings sometimes hear from relatives overseas after an arrest. A firm that handles extradition questions or cases involving foreign nationals may want those searchers to find it. In those situations, add the relevant countries to your filter instead of excluding them, and treat those pages as their own group when you review results.</p>
+<p>For the wider picture on how search data guides decisions at a defense firm, the <a href="https://officialsbdmarketing.data.blog/">legal marketing analytics and search data guides</a> go further into reports, tracking and measurement.</p>
+<h2 id="questions-defense-lawyers-ask-about-foreign-search-data">Questions defense lawyers ask about foreign search data</h2>
+<h3>Does traffic from other countries hurt my rankings at home?</h3>
+<p>There is no sign that it does. Google ranks pages for local searchers based on relevance to their query and location. Foreign impressions mainly affect how you read your own reports.</p>
+<h3>Should I block visitors from outside the United States?</h3>
+<p>Usually not. Blocking can stop legitimate visitors, such as a parent working abroad, and it can create problems for crawlers. Filtering your reports is a safer way to deal with the noise.</p>
+<h3>How often should I check the country breakdown?</h3>
+<p>A quick look once a quarter is enough for most firms. Check sooner if a page suddenly gains impressions without any change in calls, since that is often the first hint that the new visibility is coming from somewhere you do not serve.</p>
+<p>SBD Marketing is a marketing company that works only with criminal defense law firms, with one firm per city. It helps defense practices with websites, SEO for the charges they handle, visibility in AI search tools and SEO audits.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../search-console-setup-defense-lawyer-new-to-seo/">Setting Up Google Search Console as a Defense Lawyer New to SEO</a></li><li><a href="../ranking-warrant-searches-criminal-defense-website/">Ranking for Warrant Searches on a Criminal Defense Website</a></li><li><a href="../fixing-mixed-content-https-errors-defense-firm-website/">Fixing Mixed Content and HTTPS Errors on a Defense Firm Website</a></li><li><a href="../google-january-2027-core-update-defense-sites/">Google Preannounces a January 2027 Core Update: Defense Firm Notes</a></li></ul></div></div></article><footer><div class="wrap">© 2026 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
