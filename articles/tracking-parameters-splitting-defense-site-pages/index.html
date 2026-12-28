@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keeping Tracking Parameters From Splitting a Defense Site's Pages</title><meta name="description" content="How UTM tags, ad click IDs and widget parameters create duplicate URLs on a defense firm site, and how to keep charge pages consolidated in Google."><link rel="canonical" href="https://sbdmarketing.github.io/articles/tracking-parameters-splitting-defense-site-pages/">
+<meta property="og:type" content="website"><meta property="og:title" content="Keeping Tracking Parameters From Splitting a Defense Site&#x27;s Pages"><meta property="og:description" content="How UTM tags, ad click IDs and widget parameters create duplicate URLs on a defense firm site, and how to keep charge pages consolidated in Google."><meta property="og:url" content="https://sbdmarketing.github.io/articles/tracking-parameters-splitting-defense-site-pages/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Keeping Tracking Parameters From Splitting a Defense Site's Pages", "description": "How UTM tags, ad click IDs and widget parameters create duplicate URLs on a defense firm site, and how to keep charge pages consolidated in Google.", "datePublished": "2026-12-28", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/tracking-parameters-splitting-defense-site-pages/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Keeping Tracking Parameters From Splitting a Defense Site's Pages</h1>
+<div class="byline">SBD Marketing · December 28, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#where-parameter-urls-come-from-on-a-law-firm-site">Where parameter URLs come from on a law firm site</a></li><li><a href="#why-google-mostly-copes-and-where-it-stops-coping">Why Google mostly copes, and where it stops coping</a></li><li><a href="#keep-tagged-urls-out-of-your-own-links">Keep tagged URLs out of your own links</a></li><li><a href="#give-every-charge-page-a-clean-self-referencing-canonical">Give every charge page a clean self-referencing canonical</a></li><li><a href="#keep-sitemaps-clean-and-leave-the-parameters-reachable">Keep sitemaps clean and leave the parameters reachable</a></li><li><a href="#checking-what-google-actually-chose">Checking what Google actually chose</a></li><li><a href="#questions-defense-lawyers-ask-about-tracking-parameters">Questions defense lawyers ask about tracking parameters</a></li></ol></nav>
+<p>A defense firm might run Google Ads for DUI cases, send a monthly email to referring lawyers and post a new charge page on social media in the same week. Each of those channels tends to add something to the end of a link. The DUI page that lives at /dui-defense/ can arrive in a browser as /dui-defense/?utm_source=newsletter, or with a long gclid string from an ad click, or with a parameter a chat widget appended. A person sees one page. A crawler sees several addresses that could each be fetched and indexed.</p>
+<p>Most of the time Google works this out and folds the variations into one URL. Trouble starts when parameter versions leak into the places Google reads as signals about which address is the real one, such as internal links, sitemaps and canonical tags. This piece looks at where those leaks come from on a typical defense firm site and how to close them without breaking the tracking your marketing reports depend on.</p>
+<h2 id="where-parameter-urls-come-from-on-a-law-firm-site">Where parameter URLs come from on a law firm site</h2>
+<p>The usual sources are easy to list once you know to look for them.</p>
+<ul><li>UTM tags added to links in emails, social posts and directory profiles so analytics can name the source.</li><li>Click IDs that ad platforms append automatically, such as gclid for Google Ads.</li><li>Parameters added by plugins for sorting, filtering, printing or sharing a page.</li><li>Preview or session parameters from a page builder that slip into a published link.</li><li>Parameters a review request tool or call tracking script adds to a landing page link.</li></ul>
+<p>The tracking parameters exist for good reasons, and stripping them out would cost the firm its ability to tell which channel produced a signed case. The goal is to keep them out of everything that tells Google how your site is organized.</p>
+<h2 id="why-google-mostly-copes-and-where-it-stops-coping">Why Google mostly copes, and where it stops coping</h2>
+<p>Google retired the URL Parameters tool in Search Console in 2022, explaining that its systems had become good at working out which parameters change content and which do not. There is no longer a setting where you tell Google to ignore utm_source. What you have instead are signals, and Google weighs them together when it picks a canonical URL.</p>
+<p>When those signals agree, the clean URL wins and the tagged versions sit quietly in the background. When they disagree, Google may choose a parameter version as the canonical for a charge page. Search Console data then splits across two addresses, and the version showing in results can carry a tracking tag that makes later reports harder to read.</p>
+<h2 id="keep-tagged-urls-out-of-your-own-links">Keep tagged URLs out of your own links</h2>
+<p>UTM tags belong on links that point to your site from somewhere else. They should never appear on links between your own pages. An internal link with a UTM tag tells Google that the tagged address is one you want people to reach, and in most analytics setups it also restarts the visit with a new source, which corrupts the very data the tag was meant to collect.</p>
+<p>Check the places where internal links get written once and copied everywhere: the main menu, the footer, call buttons, "related charges" blocks and any banner a marketing vendor added. Firms that paste links from their own newsletters into page copy are a common source of the problem, because the link they copied already carried a tag.</p>
+<h2 id="give-every-charge-page-a-clean-self-referencing-canonical">Give every charge page a clean self-referencing canonical</h2>
+<p>Each charge, court and process page should declare its own clean URL as the canonical. The most frequent bug here is a template that prints whatever URL was requested, parameters included, into the canonical tag. Visit a charge page with ?test=1 on the end, view the source and confirm the canonical still shows the plain address.</p>
+<p>On a large site, a developer can automate this check. There is a worked example of <a href="https://dev.to/sbdmarketing/checking-canonical-tags-across-a-law-firm-site-with-python-3895">checking canonical tags across a law firm site with Python</a> that fetches each page and compares the declared canonical against the expected URL.</p>
+<h2 id="keep-sitemaps-clean-and-leave-the-parameters-reachable">Keep sitemaps clean and leave the parameters reachable</h2>
+<p>Your XML sitemap should list only clean URLs. If a CMS plugin adds tagged or sorted versions to the sitemap, fix the setting or switch plugins.</p>
+<p>Two tempting fixes tend to backfire. Redirecting every parameter URL to the clean version can break ad tracking, since some platforms need the click ID to reach the landing page. Blocking parameters in robots.txt has a quieter cost: Google cannot read the canonical tag on a page it is not allowed to crawl, so a blocked parameter URL can still appear in the index without the signal that would have pointed Google to the right version. For most defense sites, the canonical tag plus clean internal links is enough.</p>
+<p>More guides on this kind of site maintenance are collected in the <a href="https://officialsbdmarketing.code.blog/">technical SEO notes for law firm websites</a>, which cover crawling, indexing and page structure for legal sites.</p>
+<h2 id="checking-what-google-actually-chose">Checking what Google actually chose</h2>
+<p>Search Console shows you whether the fix is holding. In the Pages report, entries marked "Alternate page with proper canonical tag" are usually parameter URLs that Google saw and correctly set aside, and a long list of them is normal. Entries marked "Duplicate, Google chose different canonical than user" deserve a closer look, because they mean Google disagreed with what your page declared.</p>
+<p>For an important charge page, run the clean URL through URL Inspection and read the Google-selected canonical. If it shows a tagged version, trace the internal link or sitemap entry that pointed Google there.</p>
+<h2 id="questions-defense-lawyers-ask-about-tracking-parameters">Questions defense lawyers ask about tracking parameters</h2>
+<h3>Should we stop using UTM tags on emails and ads?</h3>
+<p>No. Keep them on links that come from outside the site, where they tell you which channel brought a visitor. The fix is to keep them off links between your own pages and out of canonical tags and sitemaps.</p>
+<h3>Can parameter URLs hurt a charge page's rankings?</h3>
+<p>Usually the effect is indirect. When Google consolidates the versions correctly, nothing is lost. When signals conflict, the page's data and links can split across addresses, and the version shown in results may not be the one you expect.</p>
+<h3>Our Search Console lists hundreds of alternate pages. Is that a problem?</h3>
+<p>Not by itself. Google listing tagged URLs as alternates with a proper canonical means the setup is working. Pay attention to the duplicate entries where Google chose a different canonical than the one you declared.</p>
+<p>SBD Marketing works only with criminal defense firms, one firm per city. It builds websites for defense practices, handles SEO for the charges a firm defends, works on visibility in AI search tools and runs SEO audits that include checks like the ones above.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../google-ai-written-ad-summaries-ai-overviews-defense-firms/">Google Tests AI-Written Ad Summaries in AI Overviews: Defense Notes</a></li><li><a href="../foreign-search-data-local-defense-firm/">Filtering Out Foreign Search Data for a Local Defense Firm</a></li><li><a href="../search-console-setup-defense-lawyer-new-to-seo/">Setting Up Google Search Console as a Defense Lawyer New to SEO</a></li><li><a href="../ranking-warrant-searches-criminal-defense-website/">Ranking for Warrant Searches on a Criminal Defense Website</a></li></ul></div></div></article><footer><div class="wrap">© 2026 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
