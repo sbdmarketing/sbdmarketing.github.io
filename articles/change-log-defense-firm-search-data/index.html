@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keeping a Change Log So a Defense Firm's Search Data Makes Sense</title><meta name="description" content="A dated change log helps a defense firm explain shifts in Search Console data. What to record, where to keep it and how to read charts against it."><link rel="canonical" href="https://sbdmarketing.github.io/articles/change-log-defense-firm-search-data/">
+<meta property="og:type" content="website"><meta property="og:title" content="Keeping a Change Log So a Defense Firm&#x27;s Search Data Makes Sense"><meta property="og:description" content="A dated change log helps a defense firm explain shifts in Search Console data. What to record, where to keep it and how to read charts against it."><meta property="og:url" content="https://sbdmarketing.github.io/articles/change-log-defense-firm-search-data/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Keeping a Change Log So a Defense Firm's Search Data Makes Sense", "description": "A dated change log helps a defense firm explain shifts in Search Console data. What to record, where to keep it and how to read charts against it.", "datePublished": "2026-12-31", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/change-log-defense-firm-search-data/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Keeping a Change Log So a Defense Firm's Search Data Makes Sense</h1>
+<div class="byline">SBD Marketing · December 31, 2026 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#why-charts-without-context-mislead">Why charts without context mislead</a></li><li><a href="#what-belongs-in-the-log">What belongs in the log</a></li><li><a href="#where-to-keep-it">Where to keep it</a></li><li><a href="#reading-a-chart-against-the-log">Reading a chart against the log</a></li><li><a href="#keeping-the-habit-going">Keeping the habit going</a></li><li><a href="#questions-about-change-logs-for-search-data">Questions about change logs for search data</a></li></ol></nav>
+<p>Search data for a defense firm rarely moves in a straight line. Impressions for a DUI page jump in late December, while a new assault page sits at zero for a month before it shows up at all. Each of those changes has a cause, and by the time someone opens Search Console to look, the cause is usually forgotten.</p>
+<p>A change log fixes that. It is a dated list of everything that happened to the site and to the firm's search presence, kept somewhere the whole team can see it. It costs a few minutes a week, and it turns a confusing chart into something a lawyer can read with some confidence.</p>
+<h2 id="why-charts-without-context-mislead">Why charts without context mislead</h2>
+<p>A line in the Search Console performance report shows what happened, never why. When clicks on a charge page drop, the possible reasons pile up fast: a title tag rewrite, a page moved to a new URL, a Google update, a competitor's new page, a seasonal dip, a tracking problem or a change in how Google lays out results for that query.</p>
+<p>Without a record, people guess. The guess usually lands on whatever is most on their mind that week, which is how firms end up undoing a good change because it happened to coincide with a seasonal slump. A plain log of dates gives you something better than memory to test a theory against.</p>
+<h2 id="what-belongs-in-the-log">What belongs in the log</h2>
+<p>Keep entries short. Date, what changed, which pages, and who made the change. Things worth recording for a defense firm site include:</p>
+<ul><li>New charge, court or process pages going live, with their URLs</li><li>Rewrites of titles, headings or the opening paragraphs of existing pages</li><li>URL changes, redirects and deleted pages</li><li>Template changes that touch every page, such as a new menu or footer</li><li>Changes to the Google Business Profile, including categories, hours and the office address</li><li>Known Google updates, with the dates Google announced and finished them</li><li>Firm events that affect demand, such as a lawyer joining or leaving, a new office or a pause in paid ads</li><li>Problems such as an outage, a broken form, a robots.txt mistake or an analytics tag that stopped firing</li></ul>
+<p>That last group matters more than people expect. A week of missing analytics data looks exactly like a week with no visitors, and six months later nobody remembers which it was.</p>
+<h2 id="where-to-keep-it">Where to keep it</h2>
+<p>The best place is the one people will actually use. A shared spreadsheet with four columns works fine and is easy to filter by page. Some firms keep it in their project tool so that each finished website task creates an entry.</p>
+<p>Search Console now lets you add your own notes to the performance chart. Google announced custom annotations in November 2025, and they appear as markers on the report so you can see a change and its date in the same view. GA4 has a similar annotation feature. Both are useful, but each lives inside one tool, so a separate master log is still worth keeping. If you ever change agencies or lose access to an account, the spreadsheet stays with the firm.</p>
+<h2 id="reading-a-chart-against-the-log">Reading a chart against the log</h2>
+<p>Once the log exists, checking a change becomes a routine. Open the performance report for the page or query in question, set a date range that covers several weeks on each side of the change, and compare against the same period a year earlier if the charge is seasonal.</p>
+<p>Then ask a few plain questions. Did the drop start on the day of a logged change, or before it? Did it hit one page or the whole site? A site-wide shift that lines up with a Google update reads differently from a single page that fell the week its title was rewritten. If you pull data through the API on a schedule, the log can sit beside those weekly numbers, and there is a worked example of <a href="https://dev.to/sbdmarketing/pulling-weekly-charge-page-clicks-from-the-search-console-api-3ffe">pulling weekly charge page clicks from the Search Console API</a> that pairs well with a dated log.</p>
+<p>Give changes time before judging them. A rewritten charge page can take weeks to settle, and a week or two of movement right after a change tells you very little.</p>
+<h2 id="keeping-the-habit-going">Keeping the habit going</h2>
+<p>Logs die when they depend on one person remembering. A few ways to keep this one alive:</p>
+<ol><li>Make adding an entry part of finishing any website task, the same way you would close a ticket.</li><li>Review the log in the monthly marketing meeting before anyone looks at a chart.</li><li>Ask whoever handles the Google Business Profile to log edits there as well.</li><li>Note Google updates as they are announced, then add the finish date later.</li></ol>
+<p>For more on reading the numbers that go into a log like this, the <a href="https://officialsbdmarketing.data.blog/">guides on legal marketing analytics and search data</a> cover reports, metrics and the mistakes that most often skew them.</p>
+<h2 id="questions-about-change-logs-for-search-data">Questions about change logs for search data</h2>
+<h3>How far back should a change log go?</h3>
+<p>Start it today and fill in what you can remember from the past year, especially redesigns, URL changes and new offices. A partial history is still more useful than none, and it gets better every month.</p>
+<h3>Should the agency or the firm own the log?</h3>
+<p>The firm should own it, even if the agency writes most of the entries. It is part of the firm's record of its own website, and it should stay put if vendors change.</p>
+<h3>Do small edits really need an entry?</h3>
+<p>Fixing a typo does not. Anything that changes a title, a heading, the main content, the URL or the internal links on a page does, because those are the edits that can move rankings.</p>
+<p>SBD Marketing works only with criminal defense law firms, one firm per city. It builds websites for defense practices, handles SEO for the charges a firm defends, works on visibility in AI search tools such as ChatGPT and Gemini, and runs SEO audits that include a review of how the firm tracks its search data.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../searching-your-own-firm-google-misleading/">Why Searching Your Own Firm in Google Gives a Misleading Picture</a></li><li><a href="../ranking-charge-pages-informal-names-people-search/">Ranking Charge Pages for the Informal Names People Search</a></li><li><a href="../tracking-parameters-splitting-defense-site-pages/">Keeping Tracking Parameters From Splitting a Defense Site's Pages</a></li><li><a href="../google-ai-written-ad-summaries-ai-overviews-defense-firms/">Google Tests AI-Written Ad Summaries in AI Overviews: Defense Notes</a></li></ul></div></div></article><footer><div class="wrap">© 2026 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
