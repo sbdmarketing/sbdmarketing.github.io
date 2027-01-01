@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Core Update Data Over the Holidays: Notes for Defense Sites</title><meta name="description" content="Google&#x27;s December 2026 core update ended December 18, right before the holidays. How a defense firm can read its search data without being fooled by the dip."><link rel="canonical" href="https://sbdmarketing.github.io/articles/core-update-data-over-holidays-defense-sites/">
+<meta property="og:type" content="website"><meta property="og:title" content="Reading Core Update Data Over the Holidays: Notes for Defense Sites"><meta property="og:description" content="Google&#x27;s December 2026 core update ended December 18, right before the holidays. How a defense firm can read its search data without being fooled by the dip."><meta property="og:url" content="https://sbdmarketing.github.io/articles/core-update-data-over-holidays-defense-sites/">
+<meta name="robots" content="index,follow"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f6bff'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='900' font-size='24' text-anchor='middle' fill='white'%3ESBD%3C/text%3E%3C/svg%3E">
+<style>
+:root{--dark:#0c1a33;--accent:#1f6bff;--soft:#eef4ff;--ink:#14161a;--muted:#5b6170;--line:#e4e7ee;--bg:#ffffff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px;margin:0 auto;padding:0 20px}
+header.top{background:var(--dark);color:#fff}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;font-size:13px;font-weight:900}
+nav.top a{color:#cfd6e6;text-decoration:none;font-size:15px;margin-left:18px}nav.top a:hover{color:#fff}
+.hero{background:linear-gradient(160deg,var(--dark) 0%,var(--dark) 55%,var(--accent) 160%);color:#fff;padding:72px 0 64px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:13px;font-weight:700;color:#9fb6ff}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.12;margin:10px 0 16px;letter-spacing:-.02em;max-width:820px}
+.hero p{font-size:1.15rem;color:#dbe3f4;max-width:720px;margin:0 0 12px}
+.hero a{color:#fff;font-weight:700}
+.pill{display:inline-block;margin-top:18px;background:#fff;color:var(--dark)!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700;font-size:15px}
+section{padding:56px 0}
+section.alt{background:var(--soft)}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+p.lede{color:var(--muted);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,26,51,.10)}
+.card .meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.card h3{font-size:1.15rem;line-height:1.35;margin:0 0 10px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .more{margin-top:auto;padding-top:14px;color:var(--accent);font-weight:700;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.tile{background:#fff;border-radius:14px;padding:20px;border:1px solid var(--line)}
+.tile b{display:block;margin-bottom:6px}
+article{padding:48px 0 24px}
+.crumb{font-size:14px;margin-bottom:18px}.crumb a{text-decoration:none;font-weight:600}
+article h1{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 12px}
+.byline{color:var(--muted);font-size:14.5px;margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+article h2{font-size:1.5rem;line-height:1.3;margin:2.1em 0 .5em;letter-spacing:-.01em}
+article h3{font-size:1.15rem;margin:1.6em 0 .3em}
+article ul,article ol{padding-left:1.3em}article li{margin:.35em 0}
+.toc{background:var(--soft);border-radius:14px;padding:18px 22px;margin:0 0 28px;font-size:15.5px}
+.toc b{display:block;margin-bottom:6px}.toc ol{margin:0;padding-left:1.2em}
+.related{border-top:1px solid var(--line);margin-top:40px;padding-top:24px}
+.related ul{list-style:none;padding:0}.related li{margin:.5em 0}
+footer{background:var(--dark);color:#aeb8cc;font-size:14.5px;padding:32px 0;margin-top:40px}
+footer a{color:#fff}
+@media(max-width:640px){nav.top a{margin-left:12px;font-size:14px}.hero{padding:52px 0 44px}section{padding:40px 0}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Reading Core Update Data Over the Holidays: Notes for Defense Sites", "description": "Google's December 2026 core update ended December 18, right before the holidays. How a defense firm can read its search data without being fooled by the dip.", "datePublished": "2027-01-01", "mainEntityOfPage": "https://sbdmarketing.github.io/articles/core-update-data-over-holidays-defense-sites/", "author": {"@type": "Organization", "name": "SBD Marketing"}, "publisher": {"@type": "Organization", "name": "SBD Marketing"}}</script></head>
+<body><header class="top"><div class="wrap"><a class="brand" href="../../"><span class="mark">SBD</span>Criminal Defense SEO Field Notes</a><nav class="top"><a href="../../#articles">Articles</a><a href="../../#about">About</a></nav></div></header>
+<article><div class="narrow"><div class="crumb"><a href="../../">← Criminal Defense SEO Field Notes</a></div><h1>Reading Core Update Data Over the Holidays: Notes for Defense Sites</h1>
+<div class="byline">SBD Marketing · January 1, 2027 · 5 min read</div><nav class="toc"><b>In this article</b><ol><li><a href="#what-google-said-this-update-was-about">What Google said this update was about</a></li><li><a href="#why-holiday-weeks-distort-the-comparison">Why holiday weeks distort the comparison</a></li><li><a href="#a-simple-order-of-checks-for-january">A simple order of checks for January</a></li><li><a href="#keeping-the-spam-update-separate">Keeping the spam update separate</a></li><li><a href="#what-to-change-and-when">What to change, and when</a></li><li><a href="#questions-about-core-update-data-over-the-holidays">Questions about core update data over the holidays</a></li></ol></nav>
+<p>Google released its December 2026 core update on December 2 and said the rollout could take up to three weeks. It confirmed the rollout was complete as of December 18. A separate December 2026 spam update also ran during that window, on December 8 and 9 according to Search Engine Journal's tracking of the Search Status Dashboard. Google has also preannounced a January 2027 core update, with no start date given yet.</p>
+<p>That timing leaves defense firms with an awkward job. The first clean weeks after the update fall over Christmas and New Year's, when search behavior for criminal charges changes anyway. A firm that opens Search Console this week and sees fewer clicks on its charge pages could be looking at the update, the holidays, the spam update, or all three. These notes are about separating them.</p>
+<h2 id="what-google-said-this-update-was-about">What Google said this update was about</h2>
+<p>Before the rollout, Google said the update focused on how its systems understand and rank relevant content, including for longer and more complex questions, and on personalized results for people who have personalization turned on. That is general language, as it always is with core updates. Google does not publish a list of pages that won or lost.</p>
+<p>For a defense site, the practical reading is modest. Pages that answer a specific, detailed question (what happens at a first DUI arraignment in a given county, for example) may be judged differently than thin pages that repeat a charge name and a phone number. Nothing in the announcement points to a penalty aimed at law firms. If your traffic moved, treat it as a change in how your pages compare with others for the same queries.</p>
+<h2 id="why-holiday-weeks-distort-the-comparison">Why holiday weeks distort the comparison</h2>
+<p>Search demand for defense help does not stay flat through late December. Some charges see more searches around holiday enforcement periods, and others drop while courts are closed or running reduced calendars. Office hours change too, so calls from search can fall even when rankings hold.</p>
+<p>That means a simple comparison of the two weeks after December 18 against the two weeks before it is close to useless. Search Engine Journal pointed out that the nearest comparison weeks for this update both fall on holidays. A better set of comparisons looks like this:</p>
+<ul><li>The same weeks last year, if your site and service area were similar then.</li><li>Impressions and average position for individual charge pages, which move with rankings, rather than clicks, which move with demand.</li><li>Queries grouped by charge type, so a drop in one practice area is not hidden by a rise in another.</li><li>Calls and form submissions logged by your intake team, compared with the same period a year ago.</li></ul>
+<h2 id="a-simple-order-of-checks-for-january">A simple order of checks for January</h2>
+<p>Start with position and impressions for your ten most important charge pages. If position held steady and impressions fell, the likely cause is lower demand over the holidays. If position fell for a group of related pages, such as all of your drug charge pages, that pattern deserves a closer look once normal weeks return.</p>
+<p>Next, look at which pages now rank for the queries you lost. Open them and read them as a worried client would. Ask whether they answer the question more directly, show clearer local detail, or explain the process in steps that yours skip.</p>
+<p>Then check for technical problems that have nothing to do with the update. A broken redirect or a page accidentally set to noindex during a year-end site edit will look like an update loss in the charts. The URL Inspection tool in Search Console will show you quickly whether Google can still index a page.</p>
+<p>Finally, write down what you found and the date you found it. With a January core update already preannounced, you will want a record of where each page stood before the next one starts.</p>
+<h2 id="keeping-the-spam-update-separate">Keeping the spam update separate</h2>
+<p>The spam update that ran on December 8 and 9 is listed by Google as its own update. Spam updates target practices that break Google's spam policies, such as scaled content made mainly to manipulate rankings, expired domain abuse and link schemes. A defense firm that bought links, or runs a network of thin city pages, should review those practices first. A firm that did neither is unlikely to be the target, and its movement is more likely tied to the core update or to normal season swings.</p>
+<p>For a broader summary of the update and the first steps to take, see these <a href="https://sbdmarketing-ai-search.netlify.app/articles/google-december-2026-core-update-done-defense-firms/">notes on Google's completed December 2026 core update for defense firms</a>, which cover what to check in AI features as well as regular results.</p>
+<h2 id="what-to-change-and-when">What to change, and when</h2>
+<p>Resist rewriting pages in the first week of January. Changes made during a holiday dip get credited or blamed for movement they did not cause. Wait until you have at least two normal weeks after the courts return to full calendars, then make changes to the pages where average position fell.</p>
+<p>When you do make changes, focus on substance. Add the local court details a reader needs, explain the steps after an arrest in order, and remove filler that repeats the same point. Google's advice after core updates has stayed consistent for years: there is no specific fix to apply, and the best response is to make pages more useful for the people searching. You can follow more updates like this one in the <a href="https://officialsbdmarketing.news.blog/">legal SEO and AI search industry news library</a>.</p>
+<h2 id="questions-about-core-update-data-over-the-holidays">Questions about core update data over the holidays</h2>
+<h3>How long should a defense firm wait before judging this update?</h3>
+<p>Wait until you have at least two normal weeks of data after the holidays, then compare position and impressions with the period before December 2. Calls and clicks can mislead you until demand settles.</p>
+<h3>Does a traffic drop in late December mean the site was hit?</h3>
+<p>Not necessarily. Holiday weeks change both search demand and office hours. Check whether average position fell for specific charge pages before assuming the update caused the drop.</p>
+<h3>Should the firm prepare for the January 2027 core update?</h3>
+<p>Keep a dated snapshot of rankings and impressions for your main charge pages now. When the January update starts, that record lets you tell which update caused which change.</p>
+<p>SBD Marketing works only with criminal defense firms, one firm per city. It helps defense practices with website design, SEO for the charges they defend, visibility in AI search tools such as ChatGPT and Gemini, and SEO audits.</p>
+<div class="related"><b>More from Criminal Defense SEO Field Notes</b><ul><li><a href="../change-log-defense-firm-search-data/">Keeping a Change Log So a Defense Firm's Search Data Makes Sense</a></li><li><a href="../searching-your-own-firm-google-misleading/">Why Searching Your Own Firm in Google Gives a Misleading Picture</a></li><li><a href="../ranking-charge-pages-informal-names-people-search/">Ranking Charge Pages for the Informal Names People Search</a></li><li><a href="../tracking-parameters-splitting-defense-site-pages/">Keeping Tracking Parameters From Splitting a Defense Site's Pages</a></li></ul></div></div></article><footer><div class="wrap">© 2027 SBD Marketing · <a href="../../">Criminal Defense SEO Field Notes</a></div></footer>
+</body></html>
